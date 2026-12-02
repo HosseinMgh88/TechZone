@@ -1,0 +1,117 @@
+.user-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+
+  width: 260px;
+
+  z-index: 1000;
+}
+
+.user-menu-drap {
+  padding: 20px;
+
+  background: #111318;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+
+  animation: userMenuShow 0.2s ease;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+}
+.buttons svg {
+    margin-top: 5px;
+}
+
+
+.user-menu-drap h3 {
+  margin: 0;
+
+  color: #fff;
+
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.user-menu-drap p {
+  margin: 6px 0 18px;
+
+  color: #8f939b;
+
+  font-size: 13px;
+}
+
+.user-menu-drap hr {
+  margin: 0 0 10px;
+
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.user-menu-drap span , .user-menu-drap a {
+  display: flex;
+  align-items: center;
+
+  min-height: 42px;
+  padding: 0 10px;
+
+  color: #c5c7cc;
+
+  font-size: 14px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.user-menu-drap span:hover, .user-menu-drap a:hover {
+  color: #fff;
+
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.buttons .logout {
+    color: rgb(239, 18, 18);
+}
+
+.logout:hover {
+    color: #fff;
+}
+
+
+/* Logout */
+
+.user-menu-drap span:last-child {
+  margin-top: 8px;
+
+}
+
+.user-menu-drap span:last-child:hover {
+
+  background: rgba(220, 70, 70, 0.08);
+}
+
+
+/* Animation */
+
+@keyframes userMenuShow {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

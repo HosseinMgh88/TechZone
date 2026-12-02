@@ -1,0 +1,175 @@
+.auth-overlay {
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(5px);
+
+    z-index: 1000;
+}
+
+.auth-modal {
+    width: 420px;
+    max-width: calc(100% - 40px);
+box-sizing: border-box;
+    padding: 35px;
+text-align: center;
+    background: #ffffff;
+    border-radius: 18px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.auth-modal h2 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    color: #111827;
+}
+
+.auth-modal article {
+    margin: 0 0 25px;
+    color: #6b7280;
+}
+
+.auth-modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.auth-modal form div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.auth-modal label {
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.auth-modal input {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 13px 14px;
+
+    border: 1px solid #d1d5db;
+    border-radius: 9px;
+
+    outline: none;
+    font-size: 15px;
+
+    transition: 0.2s;
+}
+
+.auth-modal input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.auth-modal form button {
+    margin-top: 5px;
+
+    padding: 13px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: #2563eb;
+    color: white;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.auth-modal form button:hover {
+    background: #1d4ed8;
+}
+
+.auth-modal > button {
+    margin-top: 18px;
+
+    border: none;
+    background: transparent;
+
+    color: #2563eb;
+
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.auth-modal > button:hover {
+    text-decoration: underline;
+}
+.auth-modal .swich-btn {
+    border: none;
+    background: none;
+    margin-top: 30px;
+    font-weight: 600;
+}
+
+.check-email {
+  width: 100%;
+  max-width: 100%;
+  padding: 24px 8px;
+  gap: 16px;
+  color: #111827;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.check-email h2 {
+  color: #2563eb;
+  font-size: 26px;
+  letter-spacing: -0.3px;
+}
+
+.check-email p {
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.check-email .email-address {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+  color: #1d4ed8;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  border-radius: 9px;
+}
+
+.check-email button {
+  width: 100%;
+  max-width: 220px;
+  padding: 13px;
+}
+
+@media (max-width: 480px) {
+  .auth-modal {
+    width: calc(100% - 32px);
+    max-width: 420px;
+    padding: 28px 22px;
+  }
+
+  .check-email {
+    padding: 18px 0;
+  }
+
+  .check-email h2 {
+    font-size: 23px;
+  }
+}

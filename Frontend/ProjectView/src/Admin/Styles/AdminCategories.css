@@ -1,0 +1,129 @@
+.admin-categories {
+    padding: 100px 50px;
+}
+.category-table {
+  width: 100%;
+  margin-top: 28px;
+  border: 1px solid #252525;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000000;
+}
+
+.category-header,
+.admin-category {
+  display: grid;
+  grid-template-columns: 1fr 1fr 100px;
+  align-items: center;
+  padding: 18px 22px;
+}
+
+.category-header {
+  background: #1f1f1f;
+  border-bottom: 1px solid #2a2a2a;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fffcfc;
+}
+
+.admin-category {
+  border-bottom: 1px solid #252525;
+  font-size: 15px;
+  color: #f0f0f0;
+  transition: background-color 0.2s ease;
+}
+
+.admin-category:last-child {
+  border-bottom: none;
+}
+
+.admin-category:hover {
+  background-color: #1d1d1d;
+}
+
+.admin-category span:last-child {
+  color: #aaa;
+  font-weight: 500;
+
+}
+.actions {
+  display: flex;
+  gap: 20px;
+}
+.actions span {
+  color: rgb(167, 15, 15);
+  background: rgb(40, 13, 15);
+  padding: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.actions a {
+    color: rgb(23, 15, 184);
+  background: rgb(10, 8, 43);
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.categories-heading-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.add-category-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  color: #ffffff;
+  background: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.add-category-btn:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.add-category-btn:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .category-header,
+  .admin-category {
+    grid-template-columns: 1fr 120px;
+    padding: 16px;
+  }
+
+  .category-header {
+    font-size: 13px;
+  }
+
+  .admin-category {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 450px) {
+  .category-header,
+  .admin-category {
+    grid-template-columns: 1fr 90px;
+    padding: 14px 12px;
+  }
+
+  .category-header {
+    font-size: 12px;
+  }
+
+  .admin-category {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET
+**/bin/
+**/obj/
+
+# Node.js
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Database files
+*.mdf
+*.ldf
+*.bak
+
+# Sensitive development settings
+**/appsettings.Development.json

@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    list-style: none;
+    user-select: none;
+}
+body {
+    background: black;
+    color: aliceblue;
+}
+
+html {
+    scrollbar-color: #1a29af #000;
+}
+
+button, a, svg {
+    transition: 0.3s;
+}
+
+button:active, a:active, svg:active {
+    transform: scale(0.9);
+}

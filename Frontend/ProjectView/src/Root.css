@@ -1,0 +1,54 @@
+:root {
+  /* =========================
+     Background
+  ========================= */
+  --color-bg: #05070D;
+  --color-bg-secondary: #0A0F1C;
+
+  /* =========================
+     Surface / Cards
+  ========================= */
+  --color-surface: #020a17;
+  --color-surface-hover: #162238;
+
+  /* =========================
+     Primary Blue
+  ========================= */
+  --color-primary: #61baff;
+  --color-primary-hover: #0052CC;
+  --color-primary-light: #3385FF;
+  --color-primary-dark: #0f3e84;
+
+  /* =========================
+     Glow
+  ========================= */
+  --color-glow: #0084FF;
+  --color-glow-soft: rgba(3, 40, 96, 0.25);
+
+  /* =========================
+     Text
+  ========================= */
+  --color-text: #FFFFFF;
+  --color-text-secondary: #B8C2D1;
+  --color-text-muted: #6F7C91;
+
+  /* =========================
+     Border
+  ========================= */
+  --color-border: #1B2A41;
+  --color-border-hover: #0066FF;
+
+  /* =========================
+     Status
+  ========================= */
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --color-info: #38BDF8;
+
+  /* =========================
+     Basic
+  ========================= */
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+}

@@ -1,0 +1,217 @@
+.products-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background: var(--color-surface);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 5px #fff;
+}
+
+.filter-drapdown {
+  position: relative;
+}
+.filter-btn {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 50px;
+  background: none;
+  box-shadow: 0 0 5px #fff;
+  border-radius: 15px;
+  margin: auto;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.filter-btn:hover {
+    background: #fff;
+    color: black;
+}
+.filter-menu {
+  position: absolute;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  box-shadow: 0 0 5px #fff;
+  border-radius: 10px;
+  z-index: 111;
+  width: 180px;
+  box-sizing: border-box;
+ visibility: hidden;
+  max-height: 0;
+  transition: 0.3s;
+}
+.filter-menu.active {
+  visibility: visible;
+
+  max-height: 550px;
+}
+
+.filter-menu span {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px 40px;
+  font-weight: 600;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.filter-menu span:not(:last-child) {
+  border-bottom: 1px solid #413c3c;
+}
+
+.filter-menu span:hover, .filter-menu span.active {
+  background: #fff;
+  color: black;
+}
+
+.filter-btn span {
+  font-size: 1rem;
+}
+.filter-btn span svg {
+  margin-top: 10px;
+}
+.search-bar input{
+padding: 10px 20px;
+background: none;
+color: #fff;
+border-radius: 15px;
+border: none;
+outline: none;
+box-shadow: 0 0 5px #fff;
+caret-color: rgb(67, 103, 250);
+}
+.search-bar input::placeholder {
+    color: #fff;
+    font-weight: 500;
+}
+
+.sort-dropdown {
+  position: relative;
+}
+.sort-btn {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 30px;
+  background: none;
+  box-shadow: 0 0 5px #fff;
+  border-radius: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.sort-btn svg {
+  margin-top: 4px;
+  color: #fff;
+}
+.sort-btn:hover {
+  background: #fff;
+  color: black;
+}
+.sort-btn:hover svg {
+  color: black;
+}
+.sort-menu {
+  position: absolute;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  box-shadow: 0 0 5px #fff;
+  border-radius: 15px;
+  z-index: 111;
+  width: 220px;
+  right: -50px;
+  font-weight: 600;
+  max-height: 0;
+  transition: 0.3s;
+}
+.sort-menu.active {
+  max-height: 300px;
+}
+.sort-menu span {
+  display: block;
+  width: 100%;
+  padding: 20px 40px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.sort-menu span:hover, .sort-menu span.active {
+  background: #fff;
+  color: black;
+}
+.sort-menu span:not(:last-child) {
+  border-bottom: 1px solid ;
+
+}
+
+@media (max-width: 800px) {
+  .products-toolbar {
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 16px;
+  }
+
+  .search-bar {
+    width: 100%;
+    order: -1;
+  }
+
+  .search-bar input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .filter-drapdown,
+  .sort-dropdown {
+    flex: 1;
+  }
+
+  .filter-btn,
+  .sort-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .filter-btn {
+    padding: 10px 20px;
+  }
+
+  .sort-btn {
+    padding: 13px 20px;
+  }
+
+  .filter-menu {
+    width: 100%;
+    min-width: 180px;
+  }
+
+  .sort-menu {
+    width: 100%;
+    min-width: 200px;
+    right: 0;
+  }
+}
+
+@media (max-width: 500px) {
+  .products-toolbar {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .filter-btn,
+  .sort-btn {
+    font-size: 0.85rem;
+  }
+
+  .filter-menu span,
+  .sort-menu span {
+    padding: 15px 20px;
+    font-size: 0.85rem;
+  }
+}

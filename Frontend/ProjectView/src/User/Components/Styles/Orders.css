@@ -1,0 +1,201 @@
+/* Orders.css */
+.orders {
+  background-color: #0b0e14;
+  color: white;
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 150px auto;
+  text-align: center;
+}
+
+.section-heading h2 {
+  font-size: 24px;
+  margin-bottom: 5px;
+  text-align: center;
+}
+.section-heading p {
+  color: #a0a0a0;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.empth-order {
+  text-align: center;
+}
+
+.order {
+  background-color: #11161d;
+  border: 1px solid #1e252e;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1e252e;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+
+.order-title h3 {
+  margin: 0;
+  font-size: 18px;
+}
+.order-title span {
+  color: #a0a0a0;
+  font-size: 14px;
+}
+
+.status h4 {
+  margin: 0;
+  padding: 5px 12px;
+  background: #1a3328;
+  color: #4ade80;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.order-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.items-image {
+  display: flex;
+  gap: 10px;
+}
+
+.items-image img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  background: #1e252e;
+  border-radius: 8px;
+}
+
+.order-info {
+  text-align: right;
+}
+.order-info h4 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+}
+
+.order-info a {
+  display: inline-block;
+  margin-top: 20px;
+  background: transparent;
+  border: 1px solid #1e252e;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-info a:hover {
+  background: #1e252e;
+}
+@media (max-width: 700px) {
+  .orders {
+    padding: 1.5rem;
+    margin: 110px auto;
+  }
+
+  .order {
+    padding: 16px;
+  }
+
+  .order-header {
+    gap: 15px;
+  }
+
+  .order-content {
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .items-image {
+    flex-wrap: wrap;
+  }
+
+  .items-image img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .order-info h4 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 500px) {
+  .orders {
+    padding: 1rem;
+    margin: 90px auto;
+  }
+
+  .section-heading h2 {
+    font-size: 21px;
+  }
+
+  .section-heading p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .order {
+    padding: 14px;
+    border-radius: 10px;
+  }
+
+  .order-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .order-title h3 {
+    font-size: 16px;
+  }
+
+  .order-title span {
+    font-size: 13px;
+  }
+
+  .status h4 {
+    font-size: 11px;
+  }
+
+  .order-content {
+    flex-direction: column;
+  }
+
+  .items-image {
+    width: 100%;
+  }
+
+  .items-image img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .order-info {
+    text-align: left;
+  }
+
+  .order-info h4 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .order-info a {
+    margin-top: 12px;
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}

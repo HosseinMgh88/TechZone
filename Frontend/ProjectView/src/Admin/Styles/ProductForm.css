@@ -1,0 +1,126 @@
+.product-form {
+  padding: 100px 50px;
+}
+.form {
+
+  margin-top: 30px;
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.product-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-form-group.full {
+  grid-column: 1 / -1;
+}
+
+.product-form-group label {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.product-form-group input,
+.product-form-group select,
+.product-form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 9px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+  font: inherit;
+}
+
+.product-form-group input:focus,
+.product-form-group select:focus,
+.product-form-group textarea:focus {
+  border-color: rgba(84, 110, 255, 0.6);
+}
+.product-form-group select option {
+  background: black;
+}
+
+.product-form-group textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.file-input {
+  padding: 10px !important;
+}
+
+.featured-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.featured-checkbox input {
+  width: auto;
+}
+
+.form-submit {
+  margin-top: 25px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  background: rgb(84, 110, 255);
+  color: white;
+  font: inherit;
+  font-weight: 600;
+}
+
+@media (max-width: 800px) {
+  .product-form {
+    padding: 80px 30px;
+  }
+
+  .form {
+    padding: 24px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .product-form-group.full {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 500px) {
+  .product-form {
+    padding: 65px 16px;
+  }
+
+  .form {
+    margin-top: 22px;
+    padding: 18px;
+    border-radius: 12px;
+  }
+
+  .product-form-group input,
+  .product-form-group select,
+  .product-form-group textarea {
+    padding: 11px 12px;
+  }
+
+  .form-submit {
+    width: 100%;
+  }
+}

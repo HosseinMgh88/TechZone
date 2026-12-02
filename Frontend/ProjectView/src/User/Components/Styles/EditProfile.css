@@ -1,0 +1,29 @@
+.edit-profile {
+    padding: 120px 60px;
+}
+.edit-profile-form {
+    background: #030210ad;
+    max-width: 400px;
+    padding: 25px;
+    margin: 80px auto 0 auto;
+    text-align: center;
+    box-shadow: 0 0 10px #171f7c;
+    border-radius: 10px;
+}
+.edit-profile-form h2 {
+    margin-bottom: 40px;
+}
+.edit-profile-form button {
+    padding: 10px 20px;
+    background: #050823;
+    color: aliceblue;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.edit-profile-form input::placeholder {
+    color: aliceblue;
+}
+.edit-profile-form button:hover {
+    background: #101330;
+}

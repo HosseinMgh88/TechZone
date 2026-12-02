@@ -1,0 +1,32 @@
+.admin-header {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:20px 30px;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+.sidebar-icon {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.sidebar-icon svg {
+    font-size: 1.7rem;
+    cursor: pointer;
+}
+.user-notif-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.user-notif-icons svg {
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+.user-notif-icons svg:hover {
+    color: rgb(84, 110, 255);
+}

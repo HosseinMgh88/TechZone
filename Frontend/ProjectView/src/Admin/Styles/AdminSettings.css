@@ -1,0 +1,175 @@
+.admin-settings {
+  padding: 80px 30px;
+  color: #fff;
+}
+
+.settings-header {
+  margin-bottom: 35px;
+}
+
+.settings-header h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+}
+
+.settings-header p {
+  margin: 0;
+  color: #888;
+}
+
+.settings-sections {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.settings-card {
+  padding: 30px;
+  background: #111;
+  border: 1px solid #292929;
+  border-radius: 15px;
+}
+
+.settings-card-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #292929;
+}
+
+.settings-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #1b1b1b;
+  border: 1px solid #333;
+  font-size: 1.2rem;
+}
+
+.settings-card-header h2 {
+  margin: 0 0 5px;
+  font-size: 1.2rem;
+}
+
+.settings-card-header p {
+  margin: 0;
+  color: #777;
+  font-size: 0.85rem;
+}
+
+.settings-form-group {
+  margin-bottom: 22px;
+}
+
+.settings-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #bbb;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.settings-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  background: #0b0b0b;
+  border: 1px solid #292929;
+  border-radius: 9px;
+  transition: 0.25s;
+}
+
+.settings-input:focus-within {
+  border-color: #555;
+}
+
+.settings-input svg {
+  flex-shrink: 0;
+  color: #777;
+}
+
+.settings-input input {
+  width: 100%;
+  padding: 13px 0;
+  background: none;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.settings-save-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 13px 20px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 9px;
+  background: #fff;
+  color: #111;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.settings-save-button:hover {
+  background: #ddd;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .settings-sections {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-settings {
+    padding: 20px;
+  }
+
+  .settings-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .settings-card {
+    padding: 22px;
+  }
+
+  .settings-card-header {
+    margin-bottom: 25px;
+  }
+}
+
+@media (max-width: 400px) {
+  .admin-settings {
+    padding: 15px;
+  }
+
+  .settings-card {
+    padding: 18px;
+  }
+
+  .settings-card-header {
+    gap: 10px;
+  }
+
+  .settings-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .settings-card-header h2 {
+    font-size: 1.05rem;
+  }
+}

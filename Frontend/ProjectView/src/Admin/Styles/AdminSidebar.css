@@ -1,0 +1,55 @@
+.admin-sidebar {
+    position: fixed;
+    top: 0;
+    left: -300px;
+    height: 100vh;
+    background: rgb(10, 13, 44);
+    z-index: 10000;
+    width: 250px;
+    transition: 0.5s;
+    text-align: center;
+}
+.close-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 1.5rem;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #081a5b;
+    cursor: pointer;
+}
+.admin-sidebar.active {
+    left: 0;
+}
+.admin-logo {
+    margin: 60px 0;
+    font-size: 1.4rem;
+    font-weight: 600;
+    padding: 10px;
+}
+.links {
+    display: flex;
+    flex-direction: column;
+}
+.links li:first-child {
+    border-top: 1px solid #081a5b;
+}
+.links li {
+    padding: 20px;
+    border-bottom: 1px solid #081a5b;
+    display: flex;
+    gap :20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.links li:hover {
+    background: #081a5b;
+}
+.links li a {
+    color: aliceblue;
+}

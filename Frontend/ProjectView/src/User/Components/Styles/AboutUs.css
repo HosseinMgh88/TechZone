@@ -1,0 +1,418 @@
+/* =========================
+   About Us
+========================= */
+
+.about-us {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* =========================
+   Shared
+========================= */
+
+.about-us .section-heading {
+  text-align: center;
+}
+
+.about-us .section-heading h2 {
+  margin: 0;
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.about-us .section-heading p {
+  margin: 14px auto 0;
+  max-width: 650px;
+  color: #aaa;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.about-us article {
+  color: #b8b8b8;
+  line-height: 1.8;
+}
+
+
+/* =========================
+   1. About Hero
+========================= */
+
+.about-hero {
+  position: relative;
+  min-height: 500px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 100px 30px;
+  overflow: hidden;
+}
+
+.about-hero .section-heading {
+  position: relative;
+  z-index: 2;
+}
+
+.about-hero h2 {
+  font-size: 52px !important;
+}
+
+.about-hero .section-heading p {
+  font-size: 20px;
+}
+
+.about-hero article {
+  max-width: 700px;
+  margin: 28px auto 0;
+  font-size: 16px;
+}
+
+
+/* =========================
+   Orbs
+========================= */
+
+.about-hero .orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.about-hero .orb.blue {
+  width: 230px;
+  height: 230px;
+  background: #2563eb;
+}
+
+.about-hero .orb.purple {
+  width: 250px;
+  height: 250px;
+  background: #7c3aed;
+}
+
+.about-hero .orb:nth-child(1) {
+  top: -100px;
+  left: -80px;
+}
+
+.about-hero .orb:nth-child(2) {
+  top: 80px;
+  right: -120px;
+}
+
+.about-hero .orb:nth-child(3) {
+  bottom: -150px;
+  left: 25%;
+}
+
+.about-hero .orb:nth-child(4) {
+  bottom: -120px;
+  right: 20%;
+}
+
+
+/* =========================
+   2. Our Mission
+========================= */
+
+.our-mission {
+  position: relative;
+
+  max-width: 900px;
+  margin: 0 auto;
+
+  padding: 120px 30px;
+
+  text-align: center;
+}
+
+.our-mission .section-heading {
+  position: relative;
+  z-index: 1;
+}
+
+.our-mission .section-heading h2 {
+  margin: 0 0 35px;
+
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.our-mission article {
+  max-width: 760px;
+
+  margin: 0 auto;
+
+  padding: 45px 55px;
+
+  color: #bcbcbc;
+
+  font-size: 20px;
+  line-height: 1.9;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.our-mission::after {
+  content: "";
+
+  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  background: rgba(80, 120, 255, 0.08);
+
+  filter: blur(80px);
+
+  pointer-events: none;
+}
+
+
+/* Responsive */
+
+@media (max-width: 700px) {
+  .our-mission {
+    padding: 80px 20px;
+  }
+
+  .our-mission .section-heading h2 {
+    font-size: 32px;
+  }
+
+  .our-mission article {
+    padding: 30px 15px;
+
+    font-size: 17px;
+    line-height: 1.8;
+  }
+}
+
+
+/* =========================
+   3. What We Offer
+========================= */
+
+.what-we-offer {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 100px 30px;
+}
+
+.what-we-offer .cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+
+  margin-top: 55px;
+}
+
+.what-we-offer .card {
+  position: relative;
+
+  padding: 35px;
+
+  min-height: 170px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.025);
+
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.what-we-offer .card::after {
+  content: "";
+
+  position: absolute;
+
+  width: 150%;
+  height: 100%;
+
+  top: -120%;
+  left: -120%;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  transform: rotate(-35deg);
+
+  transition: 0.7s ease;
+
+  pointer-events: none;
+}
+
+.what-we-offer .card:hover {
+  transform: translateY(-6px);
+
+  border-color: rgba(80, 140, 255, 0.35);
+
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.what-we-offer .card:hover::after {
+  top: 100%;
+  left: 100%;
+}
+
+.what-we-offer .card h3 {
+  position: relative;
+  z-index: 1;
+
+  margin: 0 0 14px;
+
+  font-size: 21px;
+}
+
+.what-we-offer .card p {
+  position: relative;
+  z-index: 1;
+
+  margin: 0;
+
+  color: #999;
+  line-height: 1.7;
+}
+
+
+/* =========================
+   4. CTA
+========================= */
+
+.cta {
+  max-width: 1100px;
+  margin: 40px auto 100px;
+  padding: 0 30px;
+}
+
+.cta .section-heading {
+  position: relative;
+
+  padding: 80px 30px;
+
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 24px;
+
+  background:
+    radial-gradient(
+      circle at 20% 50%,
+      rgba(37, 99, 235, 0.12),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 80% 50%,
+      rgba(124, 58, 237, 0.12),
+      transparent 40%
+    ),
+    rgba(255, 255, 255, 0.025);
+
+  overflow: hidden;
+}
+
+.cta .section-heading h2 {
+  text-transform: capitalize;
+}
+
+.cta .section-heading p {
+  margin-bottom: 30px;
+}
+
+.cta .section-heading a {
+  display: inline-block;
+
+  padding: 13px 28px;
+
+  color: white;
+  text-decoration: none;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.07);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.cta .section-heading a:hover {
+  transform: translateY(-3px);
+
+  background: rgba(255, 255, 255, 0.12);
+
+  border-color: rgba(100, 150, 255, 0.4);
+}
+
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 700px) {
+  .about-us .section-heading h2 {
+    font-size: 32px;
+  }
+
+  .about-hero {
+    min-height: 450px;
+    padding: 80px 20px;
+  }
+
+  .about-hero h2 {
+    font-size: 40px !important;
+  }
+
+  .about-hero .section-heading p {
+    font-size: 17px;
+  }
+
+  .our-mission {
+    padding: 70px 20px;
+  }
+
+  .our-mission article {
+    padding: 30px 25px;
+    font-size: 17px;
+  }
+
+  .what-we-offer {
+    padding: 70px 20px;
+  }
+
+  .what-we-offer .cards {
+    grid-template-columns: 1fr;
+    margin-top: 40px;
+  }
+
+  .what-we-offer .card {
+    min-height: auto;
+  }
+
+  .cta {
+    margin-bottom: 70px;
+    padding: 0 20px;
+  }
+
+  .cta .section-heading {
+    padding: 60px 20px;
+  }
+}

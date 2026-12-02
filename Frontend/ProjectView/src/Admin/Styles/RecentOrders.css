@@ -1,0 +1,153 @@
+.recent-orders {
+  margin-top: 50px;
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(10px);
+}
+
+/* Header */
+
+.recent-orders-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.recent-orders-header h2 {
+  margin-bottom: 5px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.recent-orders-header p {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.recent-orders-header a {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: none;
+  border: 1px solid #3e3d3d;
+  color: rgb(199, 199, 199);
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.recent-orders-header a:hover {
+  opacity: 0.75;
+}
+
+/* Table Header */
+
+.recent-orders-table-header {
+  display: grid;
+  grid-template-columns: 0.7fr 2fr 1fr 1fr 1fr;
+  padding: 12px 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.75rem;
+  font-weight: 500;
+  opacity: 0.6;
+  text-transform: uppercase;
+}
+
+/* Order Row */
+
+.order-row {
+  display: grid;
+  grid-template-columns: 0.7fr 2fr 1fr 1fr 1fr;
+  align-items: center;
+  padding: 18px 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.order-row:last-child {
+  border-bottom: none;
+}
+
+.status-badge {
+  width: fit-content;
+  margin: auto;
+  padding: 5px 10px;
+  border-radius: 9999px;
+  font-weight: bold;
+}
+
+.order-row:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+@media (max-width: 800px) {
+  .recent-orders {
+    margin-top: 35px;
+    padding: 20px;
+    overflow: hidden;
+  }
+
+  .recent-orders-header {
+    gap: 15px;
+  }
+
+  .recent-orders-header h2 {
+    font-size: 1.1rem;
+  }
+
+  .recent-orders-header p {
+    font-size: 0.8rem;
+  }
+
+  .recent-orders-header a {
+    padding: 10px;
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+
+  .recent-orders-table-header,
+  .order-row {
+    min-width: 650px;
+  }
+
+  .recent-orders {
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 500px) {
+  .recent-orders {
+    margin-top: 25px;
+    padding: 16px;
+  }
+
+  .recent-orders-header {
+    align-items: flex-start;
+  }
+
+  .recent-orders-header h2 {
+    font-size: 1rem;
+  }
+
+  .recent-orders-header p {
+    font-size: 0.75rem;
+  }
+
+  .recent-orders-header a {
+    padding: 9px;
+    font-size: 0.78rem;
+  }
+
+  .recent-orders-table-header,
+  .order-row {
+    min-width: 620px;
+  }
+
+  .order-row {
+    padding: 16px 12px;
+    font-size: 0.82rem;
+  }
+}

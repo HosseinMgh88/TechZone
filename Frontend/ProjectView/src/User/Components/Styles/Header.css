@@ -1,0 +1,265 @@
+.header {
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  top: 0;
+  left: 0;
+  padding: 20px 30px;
+  background: transparent;
+  backdrop-filter: blur(10px);
+  box-sizing: border-box;
+  z-index: 1000;
+}
+.logo .logo-icon {
+  color: #009dff;
+  font-size: 2.5rem;
+}
+.logo span {
+  font-size: 1.5rem;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+.navbar {
+  display: flex;
+}
+
+.counter {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: -15px;
+  left: -2px;
+  font-size: 13px;
+  width: 17px;
+  height: 17px;
+  background: #009dff;
+  color: black;
+  z-index: 1;
+  border-radius: 50%;
+}
+.navbar .link-list {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.link-list .link {
+  position: relative;
+}
+.link a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: 0.3s;
+}
+
+.link a::after {
+  content: "";
+  position: absolute;
+  transform: scaleX(0);
+  bottom: -10px;
+  left: -5px;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(45deg, #222, var(--color-primary), #222);
+  transition: 0.3s;
+}
+.link a:hover,
+.link a.active {
+  color: var(--color-primary);
+}
+.link a:hover::after,
+.link a.active::after {
+  transform: none;
+}
+.link a.active svg {
+  color: var(--color-primary);
+}
+.navigation-icons {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.nav-icon,
+.nav-icon a {
+  position: relative;
+  color: var(--color-text);
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.nav-icon:hover,
+.nav-icon a:hover,
+.nav-icon a.active {
+  color: var(--color-primary);
+}
+@media (max-width: 900px) {
+  .header {
+    padding: 18px 25px;
+  }
+
+  .logo .logo-icon {
+    font-size: 2.2rem;
+  }
+
+  .logo span:last-child {
+    font-size: 1.3rem;
+  }
+
+  .navbar .link-list {
+    gap: 25px;
+  }
+
+  .link a {
+    font-size: 1rem;
+  }
+
+  .navigation-icons {
+    gap: 22px;
+  }
+}
+
+.mobile-menu-button {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .header {
+    padding: 15px 20px;
+  }
+
+  .logo .logo-icon {
+    font-size: 2rem;
+  }
+
+  .logo span:last-child {
+    font-size: 1.2rem;
+  }
+
+  .navigation-icons {
+    gap: 18px;
+  }
+
+  .mobile-menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: none;
+    background: none;
+    color: var(--color-text);
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+
+  .navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+
+    background: rgba(10, 10, 10, 0.96);
+    backdrop-filter: blur(12px);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(-10px);
+    transition:
+      opacity 0.25s ease,
+      visibility 0.25s ease,
+      transform 0.25s ease;
+  }
+
+  .navbar.mobile-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .navbar .link-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    padding: 10px 0;
+  }
+
+  .link-list .link {
+    width: 100%;
+  }
+
+  .link a {
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 10px;
+    font-size: 1rem;
+  }
+
+  .link a::after {
+    display: none;
+  }
+
+  .link a.active {
+    color: var(--color-primary);
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 8px;
+  }
+
+  .counter {
+    top: -8px;
+    left: -6px;
+    width: 16px;
+    height: 16px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 450px) {
+  .header {
+    padding: 13px 16px;
+  }
+
+  .logo {
+    gap: 5px;
+  }
+
+  .logo .logo-icon {
+    font-size: 1.8rem;
+  }
+
+  .logo span:last-child {
+    font-size: 1.05rem;
+  }
+
+  .navigation-icons {
+    gap: 15px;
+  }
+
+  .nav-icon,
+  .nav-icon a {
+    font-size: 1.1rem;
+  }
+
+  .mobile-menu-button {
+    font-size: 1.4rem;
+  }
+
+  .navbar {
+    padding: 0 16px;
+  }
+}
